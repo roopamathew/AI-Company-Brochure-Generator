@@ -1,6 +1,6 @@
 # AI Company Brochure Generator
 
-A Day 5 course-aligned company brochure generator powered by local Ollama.
+A company brochure generator powered by local Ollama.
 
 ## Files
 - `company_brochure_generator.ipynb` — run the workflow step by step in Jupyter.
